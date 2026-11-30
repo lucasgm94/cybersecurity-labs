@@ -1,0 +1,44 @@
+==================================================
+ REPORTE DE AUDITORÍA - WINDOWS SERVER
+ Fecha y Hora: 2026-11-16 21:07:04.001370
+==================================================
+
+[+] ESTADO DEL FIREWALL DE WINDOWS:
+    - Perfil de Dominio: ON
+    - Perfil Privado: OFF
+    - Perfil Público: OFF
+
+[+] PUERTOS ESCANEADOS:
+    - Puerto 21: Cerrado
+    - Puerto 22: ABIERTO
+    - Puerto 80: ABIERTO
+    - Puerto 443: ABIERTO
+    - Puerto 3306: Cerrado
+    - Puerto 3389: Cerrado
+    - Puerto 8080: Cerrado
+
+[+] HALLAZGOS EN DIRECTORIO WEB (C:\inetpub\wwwroot):
+    - Archivo encontrado: C:\inetpub\wwwroot\credenciales_de_acceso.txt
+    - Archivo encontrado: C:\inetpub\wwwroot\dashboard.aspx
+    - Archivo encontrado: C:\inetpub\wwwroot\dashboard.html
+    - Archivo encontrado: C:\inetpub\wwwroot\iisstart.htm
+    - Archivo encontrado: C:\inetpub\wwwroot\iisstart.png
+    - Archivo encontrado: C:\inetpub\wwwroot\index.html
+    - Archivo encontrado: C:\inetpub\wwwroot\listar.aspx
+      [!] Contenido extraído de listar.aspx:
+          -> <%@ Page Language="C#" %>
+          -> <%
+          ->     Response.ContentType = "text/plain";
+          ->     string rutaRaiz = Server.MapPath(".");
+          ->     string[] archivos = System.IO.Directory.GetFiles(rutaRaiz);
+          ->     foreach (string archivo in archivos) {
+          ->         Response.Write(System.IO.Path.GetFileName(archivo) + "\n");
+          ->     }
+          -> %>
+    - Archivo encontrado: C:\inetpub\wwwroot\login.aspx
+    - Archivo encontrado: C:\inetpub\wwwroot\notas_sistema.txt
+      [!] Contenido extraído de notas_sistema.txt:
+          -> 2026-11-04 21:01:56 - Nota: asdasdasdasdasd
+          -> 2026-11-05 20:15:06 - Nota: prueba
+          -> 2026-11-05 20:51:26 - Nota: trtreyteyeyt
+          -> 2026-11-16 20:32:25 - Nota: dfsfsdfsf
