@@ -75,7 +75,7 @@ During the audit of the isolated environment (`127.0.0.1`), the custom Python sc
 1. **▶️ Run the Auditing Script:**
    Execute the custom Python scanner inside the target Windows Server environment (run via PowerShell with administrator privileges):
    ```powershell
-   python scripts/escaner.py
+   python scripts/auditor_scanner.py
    ```
 2. **📋 Review the Generated Report:**
    The tool automatically evaluates firewall statuses, port configurations, and inspects the web root directory, exporting findings into `reports/audit_report.txt`.
