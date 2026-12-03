@@ -79,3 +79,10 @@ During the audit of the isolated environment (`127.0.0.1`), the custom Python sc
    ```
 2. **📋 Review the Generated Report:**
    The tool automatically evaluates firewall statuses, port configurations, and inspects the web root directory, exporting findings into `reports/audit_report.txt`.
+
+---
+
+## ⚖️ Credits & Disclaimer
+
+* **Lab Guidelines & Statements:** All lab guidelines, instructions, and base scenarios belong entirely to their respective creators, instructors, and the **Universidad Nacional de Tres de Febrero (UNTREF)**.
+* **Scope of Content:** I share strictly **my own personal solutions, technical execution steps, configuration outputs, and documentation** developed to complete course requirements and strengthen practical skills in defensive and offensive security operations.
