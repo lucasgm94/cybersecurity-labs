@@ -1,10 +1,10 @@
 # 🚩 CTF (Capture The Flag) Challenge — Walkthrough & Solution
 
-This repository folder contains the step-by-step resolution, evidence screenshots, and documentation for an academic CTF challenge developed during my **Diploma in Cybersecurity at UNTREF**. 
+This repository folder contains the step-by-step resolution, report documentation, and evidence screenshots for an academic CTF challenge developed during my **Diploma in Cybersecurity at UNTREF**. 
 
 The challenge covers multi-stage problem-solving involving encoding analysis, file extraction, steganography, hash identification, and offline dictionary cracking.
 
-> **Note:** All documentation, configuration files, runbooks, and reports within this folder and its subdirectories are written in **Spanish**.
+> **Note:** All content, documentation, reports, and files within this folder and its subdirectories are written in **Spanish**.
 
 ---
 
@@ -35,8 +35,8 @@ The CTF challenge was structured into four progressive levels, moving from basic
 
 ## 📂 Folder Structure
 
-* **`Resolucion_CTF.docx`**: Detailed official report and written walkthrough of the four levels.
-* **`Level1.png` to `Level4-2.png`**: Step-by-step evidence screenshots capturing tool configurations, terminal executions, and successful extractions across Windows and Kali Linux environments.
+* **`ctf-report.docx`**: Detailed official report and written walkthrough of the four levels.
+* **`screenshots/`**: Directory containing step-by-step evidence screenshots capturing tool configurations, terminal executions, and successful extractions across Windows and Kali Linux environments.
 
 ---
 
@@ -45,10 +45,3 @@ The CTF challenge was structured into four progressive levels, moving from basic
 * **Forensics & Steganography:** Kali Linux, `steghide`, hidden file extraction.
 * **Cryptographic Analysis:** Hash identification, structure analysis, and dictionary cracking (`md5decrypt`).
 * **Analytical Troubleshooting:** Multi-stage dependency resolution (using outputs from one level as keys/inputs for the next).
-
----
-
-## ⚖️ Credits & Disclaimer
-
-* **Lab Guidelines & Statements:** All lab guidelines, instructions, and base scenarios belong entirely to their respective creators, instructors, and the **Universidad Nacional de Tres de Febrero (UNTREF)**.
-* **Scope of Content:** I share strictly **my own personal solutions, technical execution steps, configuration outputs, and documentation** developed to complete course requirements and strengthen practical skills in defensive and offensive security operations.
