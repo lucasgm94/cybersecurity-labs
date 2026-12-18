@@ -13,7 +13,7 @@ A hands-on **Splunk Enterprise (Free License)** portfolio project analyzing web 
 - [How to Reproduce](#-how-to-reproduce)
 
 ## 🎯 Objectives
-- 📥 Ingest and index semi-structured web access logs (`access_combined_wcookie`) into a dedicated Splunk index (`buttercup_lab`).
+- 📥 Ingest and index semi-structured web access logs (`access_combined_wcookie`) into a dedicated Splunk index (`buttercup-lab`).
 - 💰 Enrich transactional purchase events using a CSV lookup table (`prices.csv`) to calculate regular and promotional revenue.
 - 🚦 Track HTTP traffic health and isolate client (`4xx`) and server (`5xx`) error spikes over time.
 - 🕵️ Identify client IPs generating abnormal HTTP error rates.
@@ -21,8 +21,8 @@ A hands-on **Splunk Enterprise (Free License)** portfolio project analyzing web 
 
 ## 🏗️ Architecture & Data Sources
 - 🖥️ **Platform:** Splunk Enterprise (Free License — 500 MB/day ingestion limit, no scheduled alerts or role-based access control).
-- 🗂️ **Index:** `buttercup_lab`
-- 🏷️ **Host:** `buttercup-lab`
+- 🗂️ **Index:** `buttercup-lab`
+- 🏷️ **Host:** `buttercup-lab` *(same identifier used for both index and host during ingestion)*
 - 📄 **Sourcetype:** `access_combined_wcookie`
 - 📦 **Dataset:** Official Splunk tutorial data (`tutorialdata.zip` and `Prices.csv.zip`).
   - *Note: Raw `.zip` archive files are excluded from this repository. You can download them directly from Splunk's official tutorial documentation.*
@@ -97,7 +97,7 @@ The lookup table enriches web events using `productId` as the matching key (see 
 3. 📤 **Upload web logs:**
    - Go to **Settings > Add Data > Upload** and select `tutorialdata.zip`.
    - Leave Source Type as *Automatic*.
-   - Set **Host** to `buttercup-lab` and **Index** to `buttercup_lab` (create it first if needed, or replace `buttercup_lab` with `main` in the SPL queries).
+   - Set **Host** to `buttercup-lab` and **Index** to `buttercup-lab` (create it first if needed, or replace `buttercup-lab` with `main` in the SPL queries).
 
 4. 🔗 **Configure the lookup table:**
    - Extract `prices.csv` from `Prices.csv.zip`.
