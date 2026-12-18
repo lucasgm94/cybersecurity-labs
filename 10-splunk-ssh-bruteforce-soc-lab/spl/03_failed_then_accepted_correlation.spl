@@ -1,0 +1,10 @@
+# Potential Compromise: Failed Logins Followed by Successful Login
+# Purpose: Correlate high-risk source IPs with both failed attempts and accepted sessions.
+index="soc_ssh_lab" ("Failed password" OR "Accepted ")
+| rex "(?:for (?:invalid user )?(?<src_user>\S+) )from (?<src_ip>\d+\.\d+\.\d+\.\d+)"
+| stats count(eval(searchmatch("Failed password"))) AS failed_attempts,
+        count(eval(searchmatch("Accepted "))) AS accepted_logins,
+        values(src_user) AS users
+        BY src_ip
+| where failed_attempts >= 5 AND accepted_logins >= 1
+| sort - failed_attempts

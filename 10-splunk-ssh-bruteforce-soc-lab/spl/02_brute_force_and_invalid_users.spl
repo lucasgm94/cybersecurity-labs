@@ -1,0 +1,12 @@
+# SSH Brute-Force & Invalid User Scanning Detection
+# Purpose: Identify source IPs generating high volumes of failed SSH logins.
+index="soc_ssh_lab" "Failed password"
+| rex "Failed password for (?:invalid user )?(?<src_user>\S+) from (?<src_ip>\d+\.\d+\.\d+\.\d+)"
+| eval is_invalid=if(searchmatch("invalid user"), 1, 0)
+| stats count AS failed_attempts,
+        sum(is_invalid) AS invalid_user_attempts,
+        dc(src_user) AS unique_users_targeted,
+        values(src_user) AS targeted_users
+        BY src_ip
+| where failed_attempts >= 5
+| sort - failed_attempts

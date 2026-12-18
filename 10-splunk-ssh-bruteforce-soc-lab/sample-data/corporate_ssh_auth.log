@@ -1,0 +1,223 @@
+Dec 17 06:00:19 dmz-bastion-01 sshd[31118]: Accepted publickey for mlopez from 192.168.1.50 port 59004 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 06:01:38 dmz-bastion-01 sshd[30153]: Accepted password for sdevops from 10.10.20.15 port 43665 ssh2
+Dec 17 06:06:46 dmz-bastion-01 sshd[50979]: Accepted password for svc_deploy from 10.10.20.42 port 56635 ssh2
+Dec 17 06:11:57 prod-app-01 sshd[55607]: Accepted publickey for sdevops from 10.10.20.42 port 45763 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 06:13:48 prod-db-02 sshd[32059]: Accepted publickey for sdevops from 172.16.8.10 port 49105 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 06:16:42 dmz-bastion-01 sshd[17014]: Accepted publickey for jramirez from 10.10.20.42 port 48666 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 06:39:47 prod-app-01 sshd[52713]: Accepted publickey for cmendoza from 10.10.20.42 port 61303 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 06:54:35 prod-db-02 sshd[28231]: Accepted publickey for svc_deploy from 192.168.1.50 port 47223 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 06:55:58 ci-runner-03 sshd[18893]: Accepted publickey for svc_deploy from 10.10.20.15 port 42750 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 07:04:55 dmz-bastion-01 sshd[24040]: Accepted publickey for jramirez from 10.10.20.42 port 49125 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 07:18:06 ci-runner-03 sshd[43516]: Accepted publickey for cmendoza from 172.16.8.10 port 54299 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 07:22:48 prod-app-01 sshd[25633]: Accepted publickey for mlopez from 10.10.20.42 port 40667 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 07:29:20 ci-runner-03 sshd[52730]: Accepted publickey for sdevops from 192.168.1.50 port 61747 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 07:30:00 dmz-bastion-01 sshd[46154]: Accepted publickey for mlopez from 172.16.8.10 port 45294 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 07:36:55 prod-app-01 sshd[35216]: Accepted publickey for mlopez from 10.10.20.42 port 53833 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 07:40:58 ci-runner-03 sshd[24352]: Accepted publickey for cmendoza from 10.10.20.42 port 59892 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 08:04:47 dmz-bastion-01 sshd[44807]: Accepted publickey for jramirez from 10.10.20.15 port 59142 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 08:25:43 prod-db-02 sshd[24733]: Accepted publickey for cmendoza from 10.10.20.42 port 53930 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 08:33:30 dmz-bastion-01 sshd[31532]: Accepted publickey for cmendoza from 192.168.1.50 port 61293 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 08:43:54 prod-db-02 sshd[33909]: Accepted publickey for jramirez from 192.168.1.50 port 49108 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 08:45:08 prod-db-02 sshd[14209]: Accepted publickey for mlopez from 192.168.1.50 port 45007 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 08:46:10 prod-db-02 sshd[39524]: Accepted publickey for mlopez from 10.10.20.15 port 45129 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 08:58:37 ci-runner-03 sshd[43118]: Accepted publickey for jramirez from 10.10.20.15 port 43070 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 09:06:30 dmz-bastion-01 sshd[20539]: Accepted publickey for sdevops from 172.16.8.10 port 50520 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 09:10:00 dmz-bastion-01 sshd[23159]: Failed password for admin from 203.0.113.45 port 45755 ssh2
+Dec 17 09:10:00 dmz-bastion-01 sshd[18661]: Disconnected from authenticating user admin 203.0.113.45 port 45755 [preauth]
+Dec 17 09:10:08 dmz-bastion-01 sshd[33976]: Failed password for root from 203.0.113.45 port 57675 ssh2
+Dec 17 09:10:16 dmz-bastion-01 sshd[42885]: Failed password for root from 203.0.113.45 port 57394 ssh2
+Dec 17 09:10:24 dmz-bastion-01 sshd[20783]: Failed password for admin from 203.0.113.45 port 48930 ssh2
+Dec 17 09:10:32 dmz-bastion-01 sshd[41578]: Failed password for root from 203.0.113.45 port 48420 ssh2
+Dec 17 09:10:40 dmz-bastion-01 sshd[58926]: Failed password for root from 203.0.113.45 port 49671 ssh2
+Dec 17 09:10:40 dmz-bastion-01 sshd[32198]: Disconnected from authenticating user root 203.0.113.45 port 49671 [preauth]
+Dec 17 09:10:48 dmz-bastion-01 sshd[40692]: Failed password for admin from 203.0.113.45 port 43773 ssh2
+Dec 17 09:10:56 dmz-bastion-01 sshd[19224]: Failed password for root from 203.0.113.45 port 42467 ssh2
+Dec 17 09:11:04 dmz-bastion-01 sshd[54323]: Failed password for root from 203.0.113.45 port 47392 ssh2
+Dec 17 09:11:12 dmz-bastion-01 sshd[46524]: Failed password for admin from 203.0.113.45 port 53022 ssh2
+Dec 17 09:11:20 dmz-bastion-01 sshd[15918]: Failed password for root from 203.0.113.45 port 51985 ssh2
+Dec 17 09:11:20 dmz-bastion-01 sshd[35858]: Disconnected from authenticating user root 203.0.113.45 port 51985 [preauth]
+Dec 17 09:11:28 dmz-bastion-01 sshd[27331]: Failed password for root from 203.0.113.45 port 40456 ssh2
+Dec 17 09:11:36 dmz-bastion-01 sshd[18099]: Failed password for admin from 203.0.113.45 port 57582 ssh2
+Dec 17 09:11:44 dmz-bastion-01 sshd[34155]: Failed password for root from 203.0.113.45 port 54902 ssh2
+Dec 17 09:11:52 dmz-bastion-01 sshd[48309]: Failed password for root from 203.0.113.45 port 48590 ssh2
+Dec 17 09:12:00 dmz-bastion-01 sshd[51847]: Failed password for admin from 203.0.113.45 port 52485 ssh2
+Dec 17 09:12:00 dmz-bastion-01 sshd[34344]: Disconnected from authenticating user admin 203.0.113.45 port 52485 [preauth]
+Dec 17 09:12:08 dmz-bastion-01 sshd[54226]: Failed password for root from 203.0.113.45 port 43550 ssh2
+Dec 17 09:12:16 dmz-bastion-01 sshd[40898]: Failed password for root from 203.0.113.45 port 47661 ssh2
+Dec 17 09:12:24 dmz-bastion-01 sshd[50602]: Failed password for admin from 203.0.113.45 port 40820 ssh2
+Dec 17 09:12:32 dmz-bastion-01 sshd[31496]: Failed password for root from 203.0.113.45 port 58396 ssh2
+Dec 17 09:12:40 dmz-bastion-01 sshd[24507]: Failed password for root from 203.0.113.45 port 59991 ssh2
+Dec 17 09:12:40 dmz-bastion-01 sshd[52444]: Disconnected from authenticating user root 203.0.113.45 port 59991 [preauth]
+Dec 17 09:12:48 dmz-bastion-01 sshd[51641]: Failed password for admin from 203.0.113.45 port 42071 ssh2
+Dec 17 09:12:56 dmz-bastion-01 sshd[55945]: Failed password for root from 203.0.113.45 port 55213 ssh2
+Dec 17 09:13:04 dmz-bastion-01 sshd[52548]: Failed password for root from 203.0.113.45 port 49902 ssh2
+Dec 17 09:13:12 dmz-bastion-01 sshd[17646]: Failed password for admin from 203.0.113.45 port 53379 ssh2
+Dec 17 09:13:20 dmz-bastion-01 sshd[12971]: Failed password for root from 203.0.113.45 port 44580 ssh2
+Dec 17 09:13:20 dmz-bastion-01 sshd[12438]: Disconnected from authenticating user root 203.0.113.45 port 44580 [preauth]
+Dec 17 09:13:28 dmz-bastion-01 sshd[42284]: Failed password for root from 203.0.113.45 port 49973 ssh2
+Dec 17 09:13:36 dmz-bastion-01 sshd[16369]: Failed password for admin from 203.0.113.45 port 43805 ssh2
+Dec 17 09:13:44 dmz-bastion-01 sshd[45228]: Failed password for root from 203.0.113.45 port 47693 ssh2
+Dec 17 09:13:52 dmz-bastion-01 sshd[35470]: Failed password for root from 203.0.113.45 port 44445 ssh2
+Dec 17 09:14:00 dmz-bastion-01 sshd[34314]: Failed password for admin from 203.0.113.45 port 54864 ssh2
+Dec 17 09:14:00 dmz-bastion-01 sshd[53940]: Disconnected from authenticating user admin 203.0.113.45 port 54864 [preauth]
+Dec 17 09:14:08 dmz-bastion-01 sshd[37467]: Failed password for root from 203.0.113.45 port 57701 ssh2
+Dec 17 09:14:16 dmz-bastion-01 sshd[58645]: Failed password for root from 203.0.113.45 port 59245 ssh2
+Dec 17 09:14:24 dmz-bastion-01 sshd[37189]: Failed password for admin from 203.0.113.45 port 45063 ssh2
+Dec 17 09:14:32 dmz-bastion-01 sshd[16489]: Failed password for root from 203.0.113.45 port 61460 ssh2
+Dec 17 09:21:03 ci-runner-03 sshd[45146]: Accepted publickey for cmendoza from 10.10.20.15 port 48147 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 09:24:04 prod-db-02 sshd[14508]: Accepted password for svc_deploy from 172.16.8.10 port 44340 ssh2
+Dec 17 09:24:33 ci-runner-03 sshd[20116]: Accepted password for jramirez from 10.10.20.42 port 53434 ssh2
+Dec 17 09:29:05 ci-runner-03 sshd[12847]: Accepted publickey for jramirez from 172.16.8.10 port 51270 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 09:38:15 ci-runner-03 sshd[55827]: Accepted publickey for svc_deploy from 172.16.8.10 port 58835 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 09:48:01 dmz-bastion-01 sshd[54348]: Accepted publickey for mlopez from 10.10.20.42 port 44572 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 09:54:43 dmz-bastion-01 sshd[39735]: Accepted publickey for cmendoza from 10.10.20.15 port 49617 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 09:56:24 prod-db-02 sshd[45287]: Accepted publickey for cmendoza from 10.10.20.15 port 54288 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 10:07:50 prod-app-01 sshd[43158]: Accepted publickey for cmendoza from 192.168.1.50 port 61676 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 10:17:08 ci-runner-03 sshd[49753]: Accepted publickey for svc_deploy from 10.10.20.42 port 48685 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 10:18:30 prod-app-01 sshd[34175]: Accepted publickey for svc_deploy from 10.10.20.42 port 55238 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 10:18:40 ci-runner-03 sshd[41373]: Accepted publickey for jramirez from 10.10.20.15 port 58810 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 10:20:12 ci-runner-03 sshd[36612]: Accepted publickey for sdevops from 10.10.20.42 port 60169 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 10:30:46 ci-runner-03 sshd[16352]: Accepted publickey for mlopez from 192.168.1.50 port 53338 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 10:53:14 ci-runner-03 sshd[40490]: Accepted publickey for cmendoza from 192.168.1.50 port 48366 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 11:01:01 prod-app-01 sshd[14772]: Accepted publickey for mlopez from 192.168.1.50 port 60030 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 11:03:27 prod-db-02 sshd[12614]: Accepted password for jramirez from 172.16.8.10 port 51948 ssh2
+Dec 17 11:05:58 dmz-bastion-01 sshd[30159]: Accepted publickey for mlopez from 10.10.20.15 port 41954 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 11:11:31 prod-app-01 sshd[38855]: Accepted password for mlopez from 172.16.8.10 port 43288 ssh2
+Dec 17 11:16:59 prod-db-02 sshd[58271]: Accepted publickey for mlopez from 10.10.20.42 port 53510 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 11:18:17 dmz-bastion-01 sshd[51565]: Accepted publickey for svc_deploy from 10.10.20.42 port 51235 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 11:22:03 prod-app-01 sshd[25414]: Accepted publickey for mlopez from 10.10.20.15 port 59498 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 11:24:19 prod-app-01 sshd[17435]: Accepted publickey for svc_deploy from 192.168.1.50 port 43054 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 11:33:23 dmz-bastion-01 sshd[51613]: Accepted publickey for mlopez from 172.16.8.10 port 61234 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 11:40:26 ci-runner-03 sshd[20789]: Accepted password for sdevops from 10.10.20.42 port 53141 ssh2
+Dec 17 11:43:38 prod-app-01 sshd[30444]: Accepted publickey for mlopez from 172.16.8.10 port 43542 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 11:50:34 prod-db-02 sshd[51943]: Accepted publickey for mlopez from 192.168.1.50 port 52433 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 11:58:30 ci-runner-03 sshd[42225]: Accepted publickey for cmendoza from 10.10.20.42 port 59180 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 12:08:10 prod-db-02 sshd[42615]: Accepted publickey for jramirez from 192.168.1.50 port 60306 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 12:29:39 dmz-bastion-01 sshd[30246]: Accepted publickey for mlopez from 10.10.20.15 port 60560 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 12:34:20 prod-app-01 sshd[41732]: Accepted publickey for svc_deploy from 10.10.20.42 port 46276 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 12:43:23 ci-runner-03 sshd[18167]: Accepted publickey for jramirez from 172.16.8.10 port 60419 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 13:25:00 prod-db-02 sshd[28333]: Failed password for invalid user test from 203.0.113.88 port 53373 ssh2
+Dec 17 13:25:15 prod-app-01 sshd[24238]: Failed password for invalid user git from 203.0.113.88 port 52141 ssh2
+Dec 17 13:25:30 prod-db-02 sshd[33768]: Failed password for invalid user postgres from 203.0.113.88 port 47736 ssh2
+Dec 17 13:25:45 prod-app-01 sshd[45682]: Failed password for invalid user git from 203.0.113.88 port 52036 ssh2
+Dec 17 13:26:00 dmz-bastion-01 sshd[36092]: Failed password for invalid user ubuntu from 203.0.113.88 port 41984 ssh2
+Dec 17 13:26:15 prod-db-02 sshd[39800]: Failed password for invalid user admin from 203.0.113.88 port 44002 ssh2
+Dec 17 13:26:30 prod-app-01 sshd[52054]: Failed password for invalid user git from 203.0.113.88 port 46950 ssh2
+Dec 17 13:26:45 dmz-bastion-01 sshd[13314]: Failed password for invalid user test from 203.0.113.88 port 40699 ssh2
+Dec 17 13:27:00 prod-db-02 sshd[47000]: Failed password for invalid user admin from 203.0.113.88 port 44126 ssh2
+Dec 17 13:27:15 prod-app-01 sshd[23576]: Failed password for invalid user root from 203.0.113.88 port 58160 ssh2
+Dec 17 13:27:30 dmz-bastion-01 sshd[31532]: Failed password for invalid user admin from 203.0.113.88 port 47634 ssh2
+Dec 17 13:27:45 prod-app-01 sshd[10185]: Failed password for invalid user oracle from 203.0.113.88 port 59529 ssh2
+Dec 17 13:28:00 prod-db-02 sshd[18519]: Failed password for invalid user oracle from 203.0.113.88 port 44741 ssh2
+Dec 17 13:28:15 dmz-bastion-01 sshd[17204]: Failed password for invalid user ubuntu from 203.0.113.88 port 45717 ssh2
+Dec 17 13:28:30 dmz-bastion-01 sshd[18637]: Failed password for invalid user oracle from 203.0.113.88 port 40844 ssh2
+Dec 17 13:28:45 prod-app-01 sshd[48591]: Failed password for invalid user ubuntu from 203.0.113.88 port 47796 ssh2
+Dec 17 13:29:00 prod-db-02 sshd[27391]: Failed password for invalid user root from 203.0.113.88 port 45709 ssh2
+Dec 17 13:29:15 prod-app-01 sshd[44477]: Failed password for invalid user admin from 203.0.113.88 port 53794 ssh2
+Dec 17 13:29:30 prod-app-01 sshd[41211]: Failed password for invalid user git from 203.0.113.88 port 42082 ssh2
+Dec 17 13:29:43 dmz-bastion-01 sshd[36290]: Accepted publickey for jramirez from 10.10.20.42 port 41051 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 13:29:45 prod-db-02 sshd[43635]: Failed password for invalid user oracle from 203.0.113.88 port 51863 ssh2
+Dec 17 13:30:00 dmz-bastion-01 sshd[43019]: Failed password for invalid user root from 203.0.113.88 port 54811 ssh2
+Dec 17 13:30:15 prod-app-01 sshd[57660]: Failed password for invalid user test from 203.0.113.88 port 41420 ssh2
+Dec 17 13:30:30 dmz-bastion-01 sshd[40018]: Failed password for invalid user test from 203.0.113.88 port 49883 ssh2
+Dec 17 13:30:45 dmz-bastion-01 sshd[41390]: Failed password for invalid user root from 203.0.113.88 port 41993 ssh2
+Dec 17 13:31:00 prod-db-02 sshd[42130]: Failed password for invalid user postgres from 203.0.113.88 port 43537 ssh2
+Dec 17 13:31:15 dmz-bastion-01 sshd[15294]: Failed password for invalid user postgres from 203.0.113.88 port 42408 ssh2
+Dec 17 13:31:30 prod-db-02 sshd[14304]: Failed password for invalid user test from 203.0.113.88 port 44860 ssh2
+Dec 17 13:31:45 prod-app-01 sshd[51489]: Failed password for invalid user ubuntu from 203.0.113.88 port 60457 ssh2
+Dec 17 13:42:49 ci-runner-03 sshd[38103]: Accepted password for sdevops from 192.168.1.50 port 49743 ssh2
+Dec 17 13:51:37 prod-db-02 sshd[14417]: Accepted publickey for jramirez from 10.10.20.15 port 60679 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 14:10:03 prod-db-02 sshd[14535]: Accepted publickey for svc_deploy from 10.10.20.15 port 42806 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 14:14:46 ci-runner-03 sshd[42166]: Accepted publickey for sdevops from 10.10.20.42 port 55600 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 14:20:23 dmz-bastion-01 sshd[50086]: Accepted publickey for mlopez from 192.168.1.50 port 57800 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 14:32:01 prod-app-01 sshd[59562]: Accepted publickey for mlopez from 10.10.20.15 port 48831 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 15:00:32 ci-runner-03 sshd[28132]: Accepted publickey for cmendoza from 10.10.20.15 port 43024 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 15:07:52 prod-app-01 sshd[53249]: Accepted publickey for cmendoza from 172.16.8.10 port 59232 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 15:08:04 prod-db-02 sshd[35928]: Accepted publickey for svc_deploy from 172.16.8.10 port 46967 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 15:22:28 prod-app-01 sshd[45399]: Accepted publickey for cmendoza from 10.10.20.42 port 48903 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 15:26:46 dmz-bastion-01 sshd[21759]: Accepted publickey for jramirez from 10.10.20.42 port 49707 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 15:30:55 prod-app-01 sshd[54532]: Accepted publickey for cmendoza from 172.16.8.10 port 61020 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 15:31:56 ci-runner-03 sshd[34837]: Accepted publickey for mlopez from 192.168.1.50 port 58672 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 15:48:14 prod-app-01 sshd[16586]: Accepted publickey for sdevops from 10.10.20.15 port 60766 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 15:49:43 prod-db-02 sshd[29605]: Accepted password for jramirez from 192.168.1.50 port 51323 ssh2
+Dec 17 15:51:28 prod-app-01 sshd[42798]: Accepted password for sdevops from 172.16.8.10 port 53189 ssh2
+Dec 17 16:04:01 ci-runner-03 sshd[58802]: Accepted password for cmendoza from 10.10.20.15 port 58544 ssh2
+Dec 17 16:11:48 ci-runner-03 sshd[38562]: Accepted publickey for sdevops from 10.10.20.42 port 55998 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 16:11:53 prod-db-02 sshd[44757]: Accepted publickey for mlopez from 172.16.8.10 port 45293 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 16:14:29 dmz-bastion-01 sshd[46896]: Accepted publickey for jramirez from 10.10.20.15 port 55017 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 16:15:32 dmz-bastion-01 sshd[46333]: Accepted publickey for sdevops from 172.16.8.10 port 53185 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 16:19:00 prod-db-02 sshd[55705]: Accepted publickey for cmendoza from 10.10.20.15 port 41786 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 16:22:05 prod-db-02 sshd[50528]: Accepted publickey for jramirez from 192.168.1.50 port 59867 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 16:25:36 prod-app-01 sshd[27343]: Accepted publickey for svc_deploy from 10.10.20.15 port 46808 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 16:27:42 dmz-bastion-01 sshd[46070]: Accepted password for sdevops from 172.16.8.10 port 53942 ssh2
+Dec 17 16:44:16 dmz-bastion-01 sshd[10075]: Accepted publickey for jramirez from 192.168.1.50 port 56862 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 16:49:48 ci-runner-03 sshd[20430]: Accepted publickey for svc_deploy from 192.168.1.50 port 57952 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 17:05:00 prod-app-01 sshd[45937]: Failed password for sdevops from 203.0.113.120 port 59181 ssh2
+Dec 17 17:05:06 prod-app-01 sshd[34962]: Failed password for sdevops from 203.0.113.120 port 50655 ssh2
+Dec 17 17:05:12 prod-app-01 sshd[44770]: Failed password for sdevops from 203.0.113.120 port 59575 ssh2
+Dec 17 17:05:18 prod-app-01 sshd[39734]: Failed password for sdevops from 203.0.113.120 port 49663 ssh2
+Dec 17 17:05:24 prod-app-01 sshd[49677]: Failed password for sdevops from 203.0.113.120 port 56565 ssh2
+Dec 17 17:05:30 prod-app-01 sshd[16499]: Failed password for sdevops from 203.0.113.120 port 54096 ssh2
+Dec 17 17:05:36 prod-app-01 sshd[52907]: Failed password for sdevops from 203.0.113.120 port 43749 ssh2
+Dec 17 17:05:42 prod-app-01 sshd[46132]: Failed password for sdevops from 203.0.113.120 port 61329 ssh2
+Dec 17 17:05:48 prod-app-01 sshd[38185]: Failed password for sdevops from 203.0.113.120 port 47045 ssh2
+Dec 17 17:05:54 prod-app-01 sshd[24974]: Failed password for sdevops from 203.0.113.120 port 54796 ssh2
+Dec 17 17:06:00 prod-app-01 sshd[32212]: Failed password for sdevops from 203.0.113.120 port 53559 ssh2
+Dec 17 17:06:06 prod-app-01 sshd[36131]: Failed password for sdevops from 203.0.113.120 port 54860 ssh2
+Dec 17 17:06:22 prod-app-01 sshd[37262]: Accepted password for sdevops from 203.0.113.120 port 51422 ssh2
+Dec 17 17:15:26 ci-runner-03 sshd[15771]: Accepted publickey for cmendoza from 192.168.1.50 port 58025 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 17:17:22 ci-runner-03 sshd[57270]: Accepted publickey for cmendoza from 172.16.8.10 port 48237 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 17:18:01 prod-app-01 sshd[27397]: Accepted password for cmendoza from 10.10.20.42 port 59024 ssh2
+Dec 17 17:20:50 ci-runner-03 sshd[17084]: Accepted publickey for mlopez from 172.16.8.10 port 45216 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 17:28:01 ci-runner-03 sshd[26931]: Accepted publickey for cmendoza from 10.10.20.42 port 55976 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 17:31:48 ci-runner-03 sshd[40822]: Accepted publickey for cmendoza from 192.168.1.50 port 48266 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 17:37:17 dmz-bastion-01 sshd[15610]: Accepted password for svc_deploy from 10.10.20.15 port 56928 ssh2
+Dec 17 17:38:00 ci-runner-03 sshd[51653]: Accepted password for sdevops from 10.10.20.15 port 54205 ssh2
+Dec 17 17:56:19 prod-db-02 sshd[31512]: Accepted publickey for mlopez from 10.10.20.15 port 61627 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 18:12:13 prod-db-02 sshd[36632]: Accepted password for jramirez from 172.16.8.10 port 58346 ssh2
+Dec 17 18:14:23 ci-runner-03 sshd[54682]: Accepted publickey for mlopez from 10.10.20.42 port 57405 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 18:20:36 prod-db-02 sshd[28965]: Accepted publickey for jramirez from 10.10.20.15 port 61668 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 18:48:25 prod-db-02 sshd[29764]: Accepted publickey for jramirez from 10.10.20.42 port 43339 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 18:52:29 dmz-bastion-01 sshd[36920]: Accepted publickey for mlopez from 10.10.20.42 port 58736 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 18:56:00 ci-runner-03 sshd[57874]: Accepted publickey for cmendoza from 192.168.1.50 port 49347 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 18:58:20 ci-runner-03 sshd[51363]: Accepted publickey for svc_deploy from 10.10.20.15 port 60232 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 19:01:38 ci-runner-03 sshd[10752]: Accepted password for svc_deploy from 172.16.8.10 port 58128 ssh2
+Dec 17 19:03:55 prod-app-01 sshd[40166]: Accepted publickey for sdevops from 10.10.20.42 port 46539 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 19:17:57 prod-app-01 sshd[33052]: Accepted publickey for svc_deploy from 192.168.1.50 port 55629 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 19:40:31 prod-app-01 sshd[46886]: Accepted publickey for svc_deploy from 10.10.20.15 port 44971 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 19:46:07 prod-db-02 sshd[53081]: Accepted publickey for svc_deploy from 10.10.20.15 port 60295 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 20:09:26 dmz-bastion-01 sshd[37534]: Accepted publickey for svc_deploy from 192.168.1.50 port 53624 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 20:26:13 prod-db-02 sshd[43919]: Accepted publickey for cmendoza from 192.168.1.50 port 61295 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 20:28:44 dmz-bastion-01 sshd[41667]: Accepted password for sdevops from 172.16.8.10 port 46527 ssh2
+Dec 17 20:35:35 prod-app-01 sshd[34196]: Accepted publickey for jramirez from 10.10.20.15 port 44884 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 20:37:57 ci-runner-03 sshd[15957]: Accepted publickey for cmendoza from 10.10.20.42 port 44532 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 20:42:22 ci-runner-03 sshd[52348]: Accepted publickey for sdevops from 192.168.1.50 port 41775 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 20:57:56 ci-runner-03 sshd[25682]: Accepted publickey for jramirez from 10.10.20.15 port 60644 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:02:02 dmz-bastion-01 sshd[37230]: Accepted publickey for mlopez from 10.10.20.15 port 49670 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:02:21 prod-db-02 sshd[14282]: Accepted publickey for jramirez from 172.16.8.10 port 55654 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:05:48 prod-app-01 sshd[28876]: Accepted publickey for mlopez from 172.16.8.10 port 57996 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:07:51 prod-app-01 sshd[25491]: Accepted password for jramirez from 10.10.20.15 port 43056 ssh2
+Dec 17 21:08:10 dmz-bastion-01 sshd[29226]: Accepted publickey for jramirez from 10.10.20.15 port 50629 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:17:50 prod-app-01 sshd[25945]: Accepted publickey for jramirez from 172.16.8.10 port 47261 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:18:08 ci-runner-03 sshd[14940]: Accepted publickey for mlopez from 172.16.8.10 port 55159 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:24:07 prod-db-02 sshd[46301]: Accepted publickey for mlopez from 10.10.20.15 port 51078 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:32:26 prod-db-02 sshd[52995]: Accepted publickey for sdevops from 192.168.1.50 port 53095 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:39:09 dmz-bastion-01 sshd[58956]: Accepted publickey for mlopez from 10.10.20.42 port 58394 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:40:34 prod-app-01 sshd[51198]: Accepted publickey for sdevops from 10.10.20.15 port 58089 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:41:45 prod-db-02 sshd[27700]: Accepted password for sdevops from 10.10.20.42 port 57096 ssh2
+Dec 17 21:45:07 prod-db-02 sshd[37229]: Accepted publickey for sdevops from 172.16.8.10 port 56674 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:45:11 prod-app-01 sshd[31420]: Accepted publickey for cmendoza from 192.168.1.50 port 50726 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:46:26 prod-app-01 sshd[50986]: Accepted publickey for mlopez from 172.16.8.10 port 60402 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 21:52:28 ci-runner-03 sshd[28598]: Accepted publickey for mlopez from 192.168.1.50 port 45560 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 22:02:18 prod-app-01 sshd[39755]: Accepted publickey for mlopez from 172.16.8.10 port 49264 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 22:12:28 dmz-bastion-01 sshd[25679]: Accepted publickey for mlopez from 172.16.8.10 port 57081 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 22:28:30 prod-db-02 sshd[49280]: Accepted publickey for sdevops from 10.10.20.42 port 52569 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 22:30:29 ci-runner-03 sshd[15679]: Accepted password for svc_deploy from 172.16.8.10 port 50561 ssh2
+Dec 17 22:34:01 ci-runner-03 sshd[18364]: Accepted publickey for cmendoza from 192.168.1.50 port 45408 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 22:36:09 prod-db-02 sshd[45533]: Accepted publickey for cmendoza from 10.10.20.42 port 41916 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 22:42:55 prod-db-02 sshd[59995]: Accepted publickey for sdevops from 192.168.1.50 port 51309 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 22:51:28 prod-app-01 sshd[49564]: Accepted publickey for svc_deploy from 10.10.20.15 port 54156 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 23:20:47 prod-db-02 sshd[43275]: Accepted publickey for jramirez from 172.16.8.10 port 53596 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 23:35:42 dmz-bastion-01 sshd[23050]: Accepted publickey for jramirez from 10.10.20.42 port 50171 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 23:40:29 prod-app-01 sshd[40450]: Accepted publickey for svc_deploy from 10.10.20.42 port 43976 ssh2: RSA SHA256:LabKeyFingerprint
+Dec 17 23:50:20 dmz-bastion-01 sshd[18577]: Accepted publickey for mlopez from 172.16.8.10 port 47821 ssh2: RSA SHA256:LabKeyFingerprint

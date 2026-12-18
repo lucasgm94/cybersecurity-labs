@@ -1,0 +1,10 @@
+# Failed vs Accepted SSH Authentication Over Time
+# Purpose: Visualize baseline legitimate logins versus sudden brute-force spikes.
+index="soc_ssh_lab"
+| eval auth_status=case(
+    searchmatch("Accepted "), "Accepted",
+    searchmatch("Failed password"), "Failed",
+    true(), "Other"
+  )
+| where auth_status!="Other"
+| timechart span=15m count BY auth_status
