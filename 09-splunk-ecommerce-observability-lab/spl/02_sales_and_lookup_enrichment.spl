@@ -1,0 +1,10 @@
+# Revenue & Top Selling Products (Lookup Enrichment)
+# Purpose: Enrich web purchase logs with prices.csv to calculate regular and sale revenue per product.
+index="buttercup-lab" sourcetype="access_combined_wcookie" action="purchase" status=200
+| lookup prices.csv productId OUTPUT product_name price sale_price Code
+| stats count AS total_sales, sum(price) AS total_revenue, sum(sale_price) AS total_sale_revenue BY product_name, Code
+| eval total_revenue=round(total_revenue, 2),
+       total_sale_revenue=round(total_sale_revenue, 2),
+       total_discount=round(total_revenue - total_sale_revenue, 2)
+| sort - total_revenue
+| head 10

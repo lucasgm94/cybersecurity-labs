@@ -1,0 +1,6 @@
+# HTTP Traffic & Error Rate Over Time
+# Purpose: Monitor overall web traffic health and isolate 4xx/5xx errors.
+index="buttercup-lab" sourcetype="access_combined_wcookie"
+| timechart span=1h count(eval(status>=200 AND status<400)) AS success_requests,
+                    count(eval(status>=400 AND status<500)) AS client_errors_4xx,
+                    count(eval(status>=500)) AS server_errors_5xx

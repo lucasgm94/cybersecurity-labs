@@ -1,0 +1,7 @@
+# Failed Add-to-Cart Actions & Top Source IPs
+# Purpose: Identify products or client IPs generating abnormal HTTP error rates.
+index="buttercup-lab" sourcetype="access_combined_wcookie" status>=400
+| stats count AS error_count, values(status) AS status_codes, values(uri_path) AS affected_paths BY clientip
+| where error_count > 5
+| sort - error_count
+| head 10
