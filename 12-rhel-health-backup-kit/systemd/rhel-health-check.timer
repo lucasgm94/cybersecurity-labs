@@ -1,0 +1,10 @@
+[Unit]
+Description=Run RHEL Incident Health Check periodically
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=6h
+Unit=rhel-health-check.service
+
+[Install]
+WantedBy=timers.target

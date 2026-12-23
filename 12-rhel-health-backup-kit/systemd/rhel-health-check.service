@@ -1,0 +1,8 @@
+[Unit]
+Description=RHEL Incident Health Check Script
+After=network.target
+
+[Service]
+Type=oneshot
+User=lmartinez
+ExecStart=/bin/bash /home/lmartinez/rhel-health-backup-kit/scripts/health_check.sh
