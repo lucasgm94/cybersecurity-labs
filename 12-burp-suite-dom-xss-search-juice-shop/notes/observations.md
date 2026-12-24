@@ -1,0 +1,5 @@
+# Honest Lab Observations
+
+- **Docker Troubleshooting:** At first I thought Juice Shop wasn't starting, but `docker.service` was already `active (running)` and the `systemctl status` pager was simply open. After pressing `q` and running `docker ps -a`, I saw the container didn't exist yet and created it fresh.
+- **Expectations vs. Reality in Burp Suite:** I expected Burp to flag an error, warning, or unusual server response when sending the payload. Instead, the HTTP traffic looked completely normal (`GET /rest/products/search?q=` and `GET /api/Quantitys/`), because in a **DOM XSS** the parsing and execution happen entirely inside the client's browser.
+- **Practical Difference vs. SQL Injection:** Whereas SQL Injection focuses on how the backend builds database queries and what the server returns, here the key evidence was client-side execution itself (`alert('XSS')` and the rendered `<iframe>`).
