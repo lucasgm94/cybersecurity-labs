@@ -1,4 +1,4 @@
-# 🔑 16 - Keycloak IAM & SSO
+# 🔑 Keycloak IAM & SSO
 
 Hands-on **IAM** (*Identity and Access Management*) and **SSO** (*Single Sign-On*) lab deployed with **Keycloak** (*Identity Provider*) on **Docker Compose** (*container orchestration tool*), focused on local reproducibility and security best practices without hardcoding secrets.
 
