@@ -1,0 +1,36 @@
+# Variables de entorno y secretos locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+*.keystore
+*.truststore
+
+# Datos locales de Docker / Keycloak (si llegaras a montar carpetas en vez de volúmenes)
+data/
+keycloak_data/
+*.db
+*.h2.db
+*.mv.db
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.code-workspace
