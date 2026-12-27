@@ -8,7 +8,7 @@ Hands-on **IAM** (*Identity and Access Management*) and **SSO** (*Single Sign-On
 
 ### 🐳 Reproducible Deployment
 
-- **Keycloak** running in development mode (`start-dev`), with the port bound to `127.0.0.1:8080:8080`.
+- **Keycloak** running in development mode (`start-dev`) with its default embedded **H2** database, with the port bound to `127.0.0.1:8080:8080`.
 - Persistent volume (`keycloak_data`).
 - Environment variable parameterization (`KEYCLOAK_IMAGE_TAG`, `KC_ADMIN_USER`, `KC_ADMIN_PASSWORD`).
 
@@ -23,9 +23,9 @@ Hands-on **IAM** (*Identity and Access Management*) and **SSO** (*Single Sign-On
 
 | Area | Configuration |
 |---|---|
-| 🏰 **Realm & Passwords** | Realm `iam-lab`; minimum length of 12 with uppercase, lowercase, digit, and special character |
+| 🏰 **Realm & Passwords** | Dedicated realm `iam-lab`; minimum length of 12 with uppercase, lowercase, digit, and special character |
 | 🚨 **Brute Force Detection** | Temporary lockout after failed logins, event auditing (`LOGIN_ERROR`), and lock verification on `testuser` |
-| 🔗 **OIDC** (*OpenID Connect*) **with PKCE** (*Proof Key for Code Exchange*) | Standard flow client with PKCE `S256`, bearer token network inspection, and **JWT** (*JSON Web Token*) claims verification |
+| 🔗 **OIDC** (*OpenID Connect* over OAuth 2.0) **with PKCE** (*Proof Key for Code Exchange*) | Standard flow client with PKCE `S256`, bearer token network inspection, and **JWT** (*JSON Web Token*) claims verification (`iss`, `aud`, `azp`, `sub`, `scope: "openid email profile"`, `preferred_username`, `email`) |
 | 👥 **RBAC** (*Role-Based Access Control*) | Role `app-user` assigned to group `IAM-Users`, with `testuser` as a member |
 | 📲 **MFA** (*Multi-Factor Authentication*) | **OTP** (*One-Time Password*) setup |
 
@@ -81,8 +81,20 @@ docker compose up -d
 
 **4️⃣ Open the Admin Console.** Browse to `http://localhost:8080/admin` (or `http://127.0.0.1:8080/admin`) and sign in with the credentials defined in your `.env` file.
 
+### 🔧 Troubleshooting: Volume Credentials
+
+The bootstrap admin credentials are applied on the first run. If you change them in `.env` afterwards and the new ones are not accepted by the embedded H2 database, you can reset the local volume and start the stack again:
+
+```powershell
+docker compose down -v
+docker compose up -d
+```
+
+> [!CAUTION]
+> `down -v` permanently deletes the volume, including the `iam-lab` realm, users, roles, clients, and events. Export anything you want to keep before running it.
+
 > [!WARNING]
-> This lab uses `start-dev` and local access without **TLS** (*Transport Layer Security*) or **HTTPS** (*HyperText Transfer Protocol Secure*). For production, use `start` with HTTPS/TLS, proper secret management, pinned and tested image tags, and appropriate network exposure controls.
+> This lab uses `start-dev` and local access without **TLS** (*Transport Layer Security*) or **HTTPS** (*HyperText Transfer Protocol Secure*). For production, use `start` with HTTPS/TLS, proper secret management, an external database, pinned and tested image tags, and appropriate network exposure controls.
 
 ---
 
